@@ -1,0 +1,46 @@
+name: supabase_chat_app
+description: "Chat application with Supabase"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  file_picker: ^5.2.10
+
+  # UI
+  cupertino_icons: ^1.0.6
+
+  # Supabase - совместимая версия для Flutter 3.29
+  supabase_flutter: ^1.10.15
+
+  # Stream Chat - совместимая версия
+  stream_chat_flutter: 6.5.0
+
+  # State Management
+  flutter_bloc: ^8.1.1
+  equatable: ^2.0.5
+
+  # Dependency Injection
+  get_it: ^7.2.0
+
+  # Image Picker
+  image_picker: ^0.8.7+4
+
+  # Cached Images
+  cached_network_image: ^3.2.3
+  stream_chat_flutter_core: 6.5.0
+  stream_chat: 6.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
